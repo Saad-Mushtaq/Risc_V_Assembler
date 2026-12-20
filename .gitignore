@@ -1,0 +1,9 @@
+# Compiled programs
+*.exe
+*.out
+*.o
+src/main
+src/assembler
+
+# Editor settings
+.vscode/
